@@ -1,0 +1,110 @@
+[
+  {
+    "id": 456416591,
+    "name": "RGB Blocks 1.3.1 Internal Source",
+    "tag": "rgbblocks-131-private-original-source",
+    "target": "rgb-blocks-legacy-compat-audit",
+    "draft": true,
+    "prerelease": false,
+    "assets": [
+      {
+        "id": 786121071,
+        "name": "RGB-Blocks-1.3.1-Fabric-26.1.2-full-source.tar",
+        "size": 476313600,
+        "digest": "sha256:ae5fffb7b37d7376f4e579491af878b7ed74fbe386b8691751e6d1c538bcb39c"
+      },
+      {
+        "id": 786118809,
+        "name": "RGB-Blocks-1.3.1-NeoForge-26.1.2-full-source.zip",
+        "size": 462372710,
+        "digest": "sha256:f267b09141811f3eeb64e8247fff1d08ed2e11fdbea6c5b165f52b93e31607e1"
+      }
+    ]
+  },
+  {
+    "id": 457143444,
+    "name": "UNPUBLISHED RGB Blocks 1.3.1 neoforge1211 owner handoff 45454156944",
+    "tag": "rgbblocks-131-native-handoff-neoforge1211-45454156944-1",
+    "target": "e46e5fe1a6a30ff7a75670511f4650830a71a8f6",
+    "draft": true,
+    "prerelease": true,
+    "assets": [
+      {
+        "id": 788272869,
+        "name": "HANDOFF-neoforge1211-SHA256SUMS.txt",
+        "size": 251,
+        "digest": "sha256:ee01948d916616a590eaa1df44627b0ebb5d3b5c903e8aabedd9fdc531c02574"
+      },
+      {
+        "id": 788272416,
+        "name": "RGBBlocks-1.3.1-MC1.21.1-NeoForge-21.1.265-WINDOWS-READY-SERVER.zip",
+        "size": 228938245,
+        "digest": "sha256:6e4fd597ccd041e79189fd8bdea684c0772dd66b04f414e08463b14973e62135"
+      },
+      {
+        "id": 788272275,
+        "name": "RGBBlocks-1.3.1-neoforge1211-JAR-SOURCE-MRPACK.zip",
+        "size": 45398673,
+        "digest": "sha256:23c7ea9692459b829792489040eedb8e65162f7ac2a1b783d031db4c3e77fc75"
+      },
+      {
+        "id": 788279829,
+        "name": "WINDOWS-VERIFIED.json",
+        "size": 954,
+        "digest": "sha256:935a44f4f1f1785239fb9903b76faf6913a8c31300f93d611fcd208f9c317684"
+      }
+    ]
+  },
+  {
+    "id": 457134118,
+    "name": "UNPUBLISHED RGB Blocks 1.3.1 neoforge1211 owner handoff 45452523522",
+    "tag": "rgbblocks-131-native-handoff-neoforge1211-45452523522-1",
+    "target": "cf8951135bb257ca3104123683a898f7e9cafa57",
+    "draft": true,
+    "prerelease": true,
+    "assets": []
+  },
+  {
+    "id": 457145099,
+    "name": "UNPUBLISHED RGB Blocks 1.3.1 forge1201 owner handoff 45454156944",
+    "tag": "rgbblocks-131-native-handoff-forge1201-45454156944-1",
+    "target": "e46e5fe1a6a30ff7a75670511f4650830a71a8f6",
+    "draft": true,
+    "prerelease": true,
+    "assets": [
+      {
+        "id": 788277605,
+        "name": "HANDOFF-forge1201-SHA256SUMS.txt",
+        "size": 244,
+        "digest": "sha256:02bd97537a9a7e56a737173d55f69d7da6a2756e2a8e3934ac34f20900e1c9c1"
+      },
+      {
+        "id": 788277044,
+        "name": "RGBBlocks-1.3.1-forge1201-JAR-SOURCE-MRPACK.zip",
+        "size": 29598374,
+        "digest": "sha256:549b7b40efe9fe6069e42ce8441bbcd476d32f367d73db5212efc7ccbd749e3f"
+      },
+      {
+        "id": 788277152,
+        "name": "RGBBlocks-1.3.1-MC1.20.1-Forge-47.4.28-WINDOWS-READY-SERVER.zip",
+        "size": 199959545,
+        "digest": "sha256:52b36de56b19717cead32014f5e910ffbe36bc74f3f60f6b8a2a24991fc8818c"
+      },
+      {
+        "id": 788289163,
+        "name": "WINDOWS-VERIFIED.json",
+        "size": 944,
+        "digest": "sha256:8b0be4197072793b1e269999c4f8669aa103ea04727311ebc73e436a603e3c0e"
+      }
+    ]
+  },
+  {
+    "id": 457133589,
+    "name": "UNPUBLISHED RGB Blocks 1.3.1 forge1201 owner handoff 45452523522",
+    "tag": "rgbblocks-131-native-handoff-forge1201-45452523522-1",
+    "target": "cf8951135bb257ca3104123683a898f7e9cafa57",
+    "draft": true,
+    "prerelease": true,
+    "assets": []
+  }
+]

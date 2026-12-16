@@ -1,0 +1,1332 @@
+[
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-client.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-client.yml",
+    "sha": "7c8d29b4274e703686d468a6c374876977d2f550",
+    "size": 1842,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-forge-cnb-mixed.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-forge-cnb-mixed.yml",
+    "sha": "036fd79b4f699e60cc22b91552bb7b04c3f564b2",
+    "size": 2733,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-forge-integrated-singleplayer.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-forge-integrated-singleplayer.yml",
+    "sha": "1a1587f4e579ccadfc8f2b22d0a854b714c35a84",
+    "size": 3532,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-forge-mixed-cnb-complementary-on.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-forge-mixed-cnb-complementary-on.yml",
+    "sha": "ceb364bb572b7b531fcfeac414832b99e1478b11",
+    "size": 3152,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-forge-oculus-complementary.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-forge-oculus-complementary.yml",
+    "sha": "73c60320a5646259702cd4935a994e078823522a",
+    "size": 2361,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-forge-two-dimensions.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-forge-two-dimensions.yml",
+    "sha": "d81cb6a5433fd7d247ac97bd548e19d846e0e268",
+    "size": 3382,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-forge-world-restart.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-forge-world-restart.yml",
+    "sha": "10a7c4aa806099b9003d88c6bf9d582956986bfd",
+    "size": 3216,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-inworld.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-inworld.yml",
+    "sha": "9188f45538008917fb1cc816cf404d13afbd386c",
+    "size": 2283,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-production-client.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-production-client.yml",
+    "sha": "e1659fc8b5593baa0c5d2cdd1bc802c580ab2054",
+    "size": 1987,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1201-two-client-sync.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1201-two-client-sync.yml",
+    "sha": "bd3e4fd9b4516d109897e9d03687b849789c5476",
+    "size": 2507,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-client.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-client.yml",
+    "sha": "3dfc36b4a1d28c06dbd2bd446f3c7b21239544c3",
+    "size": 1811,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-inworld.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-inworld.yml",
+    "sha": "3cc8c971695a40527c7d0e07761aeb6fe2b71e03",
+    "size": 1942,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-cnb-mixed.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-cnb-mixed.yml",
+    "sha": "d384778c346469ac0b611ea21c36c5d78f0581da",
+    "size": 2883,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-combined-acceptance.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-combined-acceptance.yml",
+    "sha": "92d5fd5436e92c2119f083a9fa3da8e76bffc86a",
+    "size": 2472,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-integrated-singleplayer.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-integrated-singleplayer.yml",
+    "sha": "eff5dea20f6e1a661b2c5663400b9da54bf884da",
+    "size": 3625,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-inworld.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-inworld.yml",
+    "sha": "26a9037c6f9ffa11abddd2dc3367cc9d0ef5b2a1",
+    "size": 2457,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-mixed-cnb-complementary-on.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-mixed-cnb-complementary-on.yml",
+    "sha": "001bb6dff59540bf5eed3ddc40b5f338b7b44d3d",
+    "size": 3242,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-mrpack.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-mrpack.yml",
+    "sha": "ded3d85e88e219ba3f5c5d0d7a66bc47ddd22e3d",
+    "size": 2147,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-rgb-probe.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-rgb-probe.yml",
+    "sha": "07775ce3007cf932cd7f2011cd6774c39d3781d2",
+    "size": 2499,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-shader-on.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-shader-on.yml",
+    "sha": "7e1e72aba3298caa2d720e128d76dbf9bb3e7c28",
+    "size": 2316,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-two-client-sync.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-two-client-sync.yml",
+    "sha": "065f506935752db5291b375ea589028ec73e6de8",
+    "size": 2845,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-two-dimensions.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-two-dimensions.yml",
+    "sha": "88c5f1fb53225fc29b39ddc145c94121452eb598",
+    "size": 3479,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-1211-neoforge-world-restart.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-1211-neoforge-world-restart.yml",
+    "sha": "3a77a49d39bfd25885f9fc832b6f0c64d9b1b423",
+    "size": 3315,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-cnb-post-login-and-distant-rapid-bake.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-cnb-post-login-and-distant-rapid-bake.yml",
+    "sha": "4b143a1a97cdee1c05d9d88d1a29ecf52ec19148",
+    "size": 7084,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-cnb-seeded-chaos-real-clients.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-cnb-seeded-chaos-real-clients.yml",
+    "sha": "a4da14fa40f8432bb9e4f3c353e555fa70a4a19d",
+    "size": 6920,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-embeddium-api.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-embeddium-api.yml",
+    "sha": "ea160b83e4a0fdcd80fdf68f63b2736e11c79cb0",
+    "size": 627,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-final-private-handoff.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-final-private-handoff.yml",
+    "sha": "5d0c76e5fcec3b310e36926c9e38be227dcdf76b",
+    "size": 11130,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-final-production-audit.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-final-production-audit.yml",
+    "sha": "3f35e9e48348f99c477e6258b3638a163240d15a",
+    "size": 5896,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-forge-loader-smoke.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-forge-loader-smoke.yml",
+    "sha": "a6650fb422cd16daee54846953fc9ac3556549ef",
+    "size": 953,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-inspect-live-logs.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-inspect-live-logs.yml",
+    "sha": "bcc291a28a4e3a58b6843d078b9c86841f496f78",
+    "size": 626,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-item-schema-audit.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-item-schema-audit.yml",
+    "sha": "69958434b1d59e3f1d7f69d4949a2318d68d109f",
+    "size": 524,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-legacy-audit.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-legacy-audit.yml",
+    "sha": "bb63500452d3f3736aab263ae625f0ef8fce41eb",
+    "size": 1448,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-legacy-two-native-release-candidates.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-legacy-two-native-release-candidates.yml",
+    "sha": "5ccb0bfb147d84903b79fb6725918ac8b335eb82",
+    "size": 6699,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-loader-smoke.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-loader-smoke.yml",
+    "sha": "d73c1346efe34d664ae2850c5d168b45b2ea5953",
+    "size": 957,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-owner-source-static-offline.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-owner-source-static-offline.yml",
+    "sha": "82b0181bf66e900da89589c3da69337d28b843fc",
+    "size": 9834,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-port-mc1201-forge.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-port-mc1201-forge.yml",
+    "sha": "b8c436dbef3723437a63f28896625e68401a042f",
+    "size": 4420,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-port-mc1211-neoforge.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-port-mc1211-neoforge.yml",
+    "sha": "ba31e86a692435c1d1657cae168f22c2b84451dc",
+    "size": 3884,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-port-mc1211.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-port-mc1211.yml",
+    "sha": "1c148fead4bb50d1be2452492722ac8b011a6969",
+    "size": 4507,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-real-cnb-dependency-contract.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-real-cnb-dependency-contract.yml",
+    "sha": "f39f4a8c70f1fae9bc71f0b1d1575f8f4e7fb80a",
+    "size": 861,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-source-recovery.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-source-recovery.yml",
+    "sha": "fd4d8ce210cebafba8435b5f085e903a86e3a194",
+    "size": 1369,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-standalone-gui-client-no-optional-mods.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-standalone-gui-client-no-optional-mods.yml",
+    "sha": "a754d5ab98824be8a7b08a7fb89608cac42978c6",
+    "size": 4831,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-standalone-no-optional-mods.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-standalone-no-optional-mods.yml",
+    "sha": "4ab07cc5ef13aea26c0274c48cf4f3bf33f4d62e",
+    "size": 4357,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-two-windows-ready-servers-native-windows-smoke.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-two-windows-ready-servers-native-windows-smoke.yml",
+    "sha": "66f844ef6e86759bf640facdd76edc4cd6f85982",
+    "size": 2240,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".github/workflows/rgb-blocks-two-windows-ready-servers.yml",
+    "path": "rgb-blocks-compat/archived-workflows/rgb-blocks-two-windows-ready-servers.yml",
+    "sha": "ec3230688a894428dbb52cb110ce7ff10de3c442",
+    "size": 3268,
+    "mode": "100644"
+  },
+  {
+    "original_path": ".gitignore",
+    "path": ".gitignore",
+    "sha": "5ef4b60c9d100260e0f0db93d394ac1c32f5d133",
+    "size": 433,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/BUGFIX_CNB_LIVE_AND_REMOTE_BAKE_2026-11-17.md",
+    "path": "rgb-blocks-compat/BUGFIX_CNB_LIVE_AND_REMOTE_BAKE_2026-11-17.md",
+    "sha": "8d448ff755e57029500439770f85b5dc6d5d65c2",
+    "size": 22349,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/EXACT_131_PORT_CONTRACT.md",
+    "path": "rgb-blocks-compat/EXACT_131_PORT_CONTRACT.md",
+    "sha": "6586b359f1c4d3361244548b0bf7c8536001e31e",
+    "size": 7546,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/MILSPEC_PRE_RELEASE_GATE_2026-11-18.md",
+    "path": "rgb-blocks-compat/MILSPEC_PRE_RELEASE_GATE_2026-11-18.md",
+    "sha": "319c9a661c2b18ef7cb617917ee63c2e0efa8d7f",
+    "size": 6018,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/NEXT_SESSION_CONTINUE.md",
+    "path": "rgb-blocks-compat/NEXT_SESSION_CONTINUE.md",
+    "sha": "7d801ba2d2cc1c7fb35eca5d4565a734e89a6b11",
+    "size": 29874,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/OWNER_SOURCE_FIRST_MIGRATION_2026-11-18.md",
+    "path": "rgb-blocks-compat/OWNER_SOURCE_FIRST_MIGRATION_2026-11-18.md",
+    "sha": "3f35c82eb3e83f71be2547a53e3cbbe52d320d45",
+    "size": 28399,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/PORT_STATUS.md",
+    "path": "rgb-blocks-compat/PORT_STATUS.md",
+    "sha": "78444beb48b1032c0883999251109077cae82026",
+    "size": 116369,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/RELEASE_TEST_REPORT_2026-11-17.md",
+    "path": "rgb-blocks-compat/RELEASE_TEST_REPORT_2026-11-17.md",
+    "sha": "231a26314985235ba879c611f1a367e7e5417e1b",
+    "size": 12009,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/SESSION_2026-11-13_EXACT_RESUME.md",
+    "path": "rgb-blocks-compat/SESSION_2026-11-13_EXACT_RESUME.md",
+    "sha": "01e962cd0785bf19db1511c50a17866d36d7c526",
+    "size": 65756,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/SESSION_RECOVERY_CHECKPOINT_2026-11-18.md",
+    "path": "rgb-blocks-compat/SESSION_RECOVERY_CHECKPOINT_2026-11-18.md",
+    "sha": "de9cf170bf5c008811e2f9af657d5376e1390750",
+    "size": 104575,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/STANDALONE_AND_OPTIONAL_ECOSYSTEM.md",
+    "path": "rgb-blocks-compat/STANDALONE_AND_OPTIONAL_ECOSYSTEM.md",
+    "sha": "dfa77e01bf509f94268eb7df5089d44a3637633c",
+    "size": 6601,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/WINDOWS_READY_SERVERS_2026-11-17.md",
+    "path": "rgb-blocks-compat/WINDOWS_READY_SERVERS_2026-11-17.md",
+    "sha": "0bca57111e04d8e55b5489c8c693f71bf73ebc84",
+    "size": 6747,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/api_boundary_diff.py",
+    "path": "rgb-blocks-compat/api_boundary_diff.py",
+    "sha": "3921a72c661a5946d584a7295c40186d7570f445",
+    "size": 9977,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/assemble_legacy_release_candidate.py",
+    "path": "rgb-blocks-compat/assemble_legacy_release_candidate.py",
+    "sha": "ffaedf7533f794138fcbddd05af3a0eb1dfd3a21",
+    "size": 12686,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/audit_item_resources.py",
+    "path": "rgb-blocks-compat/audit_item_resources.py",
+    "sha": "9d51238d9934a54c00e9002dc0428246668ee6ea",
+    "size": 2055,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/build_mc1201_forge.py",
+    "path": "rgb-blocks-compat/build_mc1201_forge.py",
+    "sha": "a39f063806d535507de119f2ad725aa8462ed67c",
+    "size": 57017,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/build_mc1211_fabric.py",
+    "path": "rgb-blocks-compat/build_mc1211_fabric.py",
+    "sha": "15e5664448e1a7fbf57e6ad86608255b3be7a4a5",
+    "size": 35833,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/build_mc1211_neoforge.py",
+    "path": "rgb-blocks-compat/build_mc1211_neoforge.py",
+    "sha": "1afeca3899d22473a8478257e798d4cd3aff63c6",
+    "size": 19632,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/build_windows_ready_server.py",
+    "path": "rgb-blocks-compat/build_windows_ready_server.py",
+    "sha": "465ccc6b231bbc9bcf9dce42de97b3fee7475a00",
+    "size": 18401,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/check_candidate.py",
+    "path": "rgb-blocks-compat/check_candidate.py",
+    "sha": "c7591eae701df0a4323303bc4c450ed593064a49",
+    "size": 5033,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/clone_owner_resources.py",
+    "path": "rgb-blocks-compat/clone_owner_resources.py",
+    "sha": "64133570814718f315e32b1b7cd82c39bed21c70",
+    "size": 1521,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/cnb_chaos_choreography.py",
+    "path": "rgb-blocks-compat/cnb_chaos_choreography.py",
+    "sha": "41b058bd6e26d7404cf0fd0cf1f4890271c39208",
+    "size": 9890,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/ecosystem-lock.json",
+    "path": "rgb-blocks-compat/ecosystem-lock.json",
+    "sha": "ed560b626b1a09efcd1738779d4e8ca9787185fb",
+    "size": 5757,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/fabric_loader_smoke.py",
+    "path": "rgb-blocks-compat/fabric_loader_smoke.py",
+    "sha": "0b90f9cdf1a4e53eff05c890978481ed8df04391",
+    "size": 3974,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/forge_loader_smoke.py",
+    "path": "rgb-blocks-compat/forge_loader_smoke.py",
+    "sha": "944ce20d162158c3c4d3778fd31da41609c302e9",
+    "size": 3372,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inject_ci_chaos_probe.py",
+    "path": "rgb-blocks-compat/inject_ci_chaos_probe.py",
+    "sha": "e6b5802b4bc2324b2788c276aac77a3d8157d3e4",
+    "size": 12280,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inject_ci_cnb_bake_stress_probe.py",
+    "path": "rgb-blocks-compat/inject_ci_cnb_bake_stress_probe.py",
+    "sha": "2ebb0c82deab81ce3f6d28ecf7a1923619512171",
+    "size": 10154,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inject_ci_dimension_probe.py",
+    "path": "rgb-blocks-compat/inject_ci_dimension_probe.py",
+    "sha": "b1430ebb458636a57cb47a1672d814ec0e778dce",
+    "size": 5525,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inject_ci_integrated_probe.py",
+    "path": "rgb-blocks-compat/inject_ci_integrated_probe.py",
+    "sha": "8966ada7a10fc7e4b11a8e1cf5d9c8c9753f6cf3",
+    "size": 11488,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inject_ci_live_cnb_edit_probe.py",
+    "path": "rgb-blocks-compat/inject_ci_live_cnb_edit_probe.py",
+    "sha": "367c058e272b80d2931c6a47fb3aeb5a524237d4",
+    "size": 10310,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inject_ci_mixed_cnb_probe.py",
+    "path": "rgb-blocks-compat/inject_ci_mixed_cnb_probe.py",
+    "sha": "c0f41869aefa63122a40460c6c055e9d0c1ad658",
+    "size": 13730,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inject_ci_neoforge_two_client_probe.py",
+    "path": "rgb-blocks-compat/inject_ci_neoforge_two_client_probe.py",
+    "sha": "e01c8480182b84af61471d52b543bea1673cd7bc",
+    "size": 10122,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inject_ci_only_light_probe.py",
+    "path": "rgb-blocks-compat/inject_ci_only_light_probe.py",
+    "sha": "315aa0b1be1bc7bc431c451e3714a84601c1aa5b",
+    "size": 23752,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inject_ci_two_client_sync_probe.py",
+    "path": "rgb-blocks-compat/inject_ci_two_client_sync_probe.py",
+    "sha": "963ae7621bbee784f49697019a1bf0b4a949b477",
+    "size": 16511,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inspect_code_api.py",
+    "path": "rgb-blocks-compat/inspect_code_api.py",
+    "sha": "3e3c0d7585deba512cbe849e11bc4cc7102a29a8",
+    "size": 2050,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inspect_embeddium.py",
+    "path": "rgb-blocks-compat/inspect_embeddium.py",
+    "sha": "e7116f5506e32997f601b7ab20d91ae690287a01",
+    "size": 2309,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/inspect_inworld_artifacts.py",
+    "path": "rgb-blocks-compat/inspect_inworld_artifacts.py",
+    "sha": "4cb7c4391930d338234e779904c082e155a16993",
+    "size": 1387,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/owner-resource-sentinels.json",
+    "path": "rgb-blocks-compat/owner-resource-sentinels.json",
+    "sha": "d62e033752831c60787e2a230fc427679b1fcb50",
+    "size": 5791,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/package_ecosystem.py",
+    "path": "rgb-blocks-compat/package_ecosystem.py",
+    "sha": "df9893d4e29d88a6af2f1afe3171fe2b764a6bc6",
+    "size": 7287,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/provision_original_pair_private_once.ps1",
+    "path": "rgb-blocks-compat/provision_original_pair_private_once.ps1",
+    "sha": "4ae6772510fd6987b41b90a58f49064062b8eab4",
+    "size": 4284,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/provision_original_source_private_once.ps1",
+    "path": "rgb-blocks-compat/provision_original_source_private_once.ps1",
+    "sha": "dede72ad3c66b5ae5c89edd03f2fd57537a31899",
+    "size": 4474,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recover_author_sources.py",
+    "path": "rgb-blocks-compat/recover_author_sources.py",
+    "sha": "0636529d9d159d1436bfe0019a665cae26c5b3c1",
+    "size": 510,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/RgbBlocksMod.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/RgbBlocksMod.java",
+    "sha": "90b61a1b34d63b72a5447dfc056fce6eb92c0f10",
+    "size": 14189,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/RgbBlocksClient.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/RgbBlocksClient.java",
+    "sha": "7e646db620741398c8ef3ebba88eb258f9c7f7f4",
+    "size": 665,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/cnb/RGBCnbGeometryBakeDebouncer.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/cnb/RGBCnbGeometryBakeDebouncer.java",
+    "sha": "e0251fd06c192eede516260a9e2c196666dce236",
+    "size": 16747,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/cnb/RGBCnbMeshIntegrity.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/cnb/RGBCnbMeshIntegrity.java",
+    "sha": "eff6e2b8be3e08a06e0c588135e87920a0f8ecf9",
+    "size": 13465,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/cnb/RGBCnbReloadWakeup.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/cnb/RGBCnbReloadWakeup.java",
+    "sha": "a31a7c1c077e469477047a6b75a295069a6767b1",
+    "size": 10794,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/config/RGBClientConfig.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/config/RGBClientConfig.java",
+    "sha": "ee3852a232e25ed1497534fa8ca8962ba3bd794e",
+    "size": 4951,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightColor4.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightColor4.java",
+    "sha": "e5142d32facb0dbbfbf6b97f0b270a7c6240fb62",
+    "size": 1423,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightColor8.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightColor8.java",
+    "sha": "6fac21e0fba59e0f4201212d3a229916d551763f",
+    "size": 901,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightEngine.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightEngine.java",
+    "sha": "c2a4a62f0fca951e2b6fba96f7adcf39d5c31cdb",
+    "size": 20619,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightPersistence.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightPersistence.java",
+    "sha": "d3b09d7d54808146122de81e37fae2a29174ea2f",
+    "size": 17797,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightSection.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightSection.java",
+    "sha": "5b8b8c75f583ef0b4ee9e0928a4166f04a790405",
+    "size": 2267,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightStorage.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBLightStorage.java",
+    "sha": "91181afeba7d1dbcf3850a7ddbbf9a44a4f94a0f",
+    "size": 4791,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBRealLightEngine.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBRealLightEngine.java",
+    "sha": "fd5ba801423febd2aa586ba36a4c8eed95404956",
+    "size": 91124,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBRenderInvalidator.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBRenderInvalidator.java",
+    "sha": "bd8d3e3bd1ce09ea3fbcc02e0ac968f941d29430",
+    "size": 14334,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBSourceIndex.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/RGBSourceIndex.java",
+    "sha": "8450139929435adbd40035be3b9c6a91fedcf2ff",
+    "size": 6660,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/SodiumQuadDataAccessor.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/SodiumQuadDataAccessor.java",
+    "sha": "5932cba1e7652a85e80f5f395264de5e071a61ec",
+    "size": 148,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/SodiumRgbBridge.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/client/lighting/SodiumRgbBridge.java",
+    "sha": "904dbb994ff9f2d63cdae67e339792af76cf9433",
+    "size": 2765,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/CnbChiseledBlockPickBlockServerConfigMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/CnbChiseledBlockPickBlockServerConfigMixin.java",
+    "sha": "da423f3e627afe08908d95e78b65fbdeb067885b",
+    "size": 1265,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/RGBBlocksMixinPlugin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/RGBBlocksMixinPlugin.java",
+    "sha": "c33db554e8dea9a0c16a296a5ec85f13a16c3c5c",
+    "size": 1218,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/ClientLevelMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/ClientLevelMixin.java",
+    "sha": "a4e6dfa004b18684b6657482399021d500092a88",
+    "size": 4599,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbChiseledBlockColorProviderMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbChiseledBlockColorProviderMixin.java",
+    "sha": "ce9125759a61bbdeb5ba8340a90604852e5575c0",
+    "size": 2110,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbChiseledBlockEntityMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbChiseledBlockEntityMixin.java",
+    "sha": "1f440b3c2c010866fb38fd2aa533280fa5fade95",
+    "size": 2547,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbChiseledBlockModelDataManagerMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbChiseledBlockModelDataManagerMixin.java",
+    "sha": "40f34d514f84d443fbfe104ae0642a5cdee14291",
+    "size": 1258,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbChiseledBlockStateModelMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbChiseledBlockStateModelMixin.java",
+    "sha": "80203aa71e121dedd0fcc2f222159ce1ee925236",
+    "size": 1436,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbMutableStatisticsLightEmissionMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/CnbMutableStatisticsLightEmissionMixin.java",
+    "sha": "8bcd79598750a551bf77b648f9db32fcfb245536",
+    "size": 2615,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/LevelLightEngineMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/LevelLightEngineMixin.java",
+    "sha": "717f224c2034606dff088c7452ced713dd43c84c",
+    "size": 811,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/LightmapRenderStateExtractorMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/LightmapRenderStateExtractorMixin.java",
+    "sha": "1ff88a486ebe2be52510d87160d2711a7cf0e0d5",
+    "size": 654,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/MinecraftDisconnectMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/MinecraftDisconnectMixin.java",
+    "sha": "35aeacd4ba06c042519733a4eb4618d1a5a49b21",
+    "size": 1969,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/ModelBlockRendererMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/ModelBlockRendererMixin.java",
+    "sha": "972b7e4578c53eef125ba0ef8b6c118b4bbac6ee",
+    "size": 1423,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/SodiumChunkBuilderMeshingTaskMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/SodiumChunkBuilderMeshingTaskMixin.java",
+    "sha": "59291462f3e4a9e64a10dd7f64ccd320f50a00a2",
+    "size": 4141,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/SodiumMutableQuadViewImplMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/SodiumMutableQuadViewImplMixin.java",
+    "sha": "e70179a83912767dfb1d5f75d579c36dde617aa1",
+    "size": 3065,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/SodiumQuadViewImplAccessorMixin.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/mixin/client/SodiumQuadViewImplAccessorMixin.java",
+    "sha": "7c0b675932858e5457298e459caff8d83004b576",
+    "size": 691,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/runtime/RGBRuntime.java",
+    "path": "rgb-blocks-compat/recovered/fabric/com/rgbblocks/runtime/RGBRuntime.java",
+    "sha": "8b89ff29e3b8886b68a10eaa3665e8e80199a5d2",
+    "size": 10571,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/RgbBlocksMod.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/RgbBlocksMod.java",
+    "sha": "2288de68e1161b7f9ba8d1ece92bafee93c32dad",
+    "size": 14414,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/cnb/RGBCnbGeometryBakeDebouncer.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/cnb/RGBCnbGeometryBakeDebouncer.java",
+    "sha": "56463cd5b91606db8e6ea47df39dd86fd638b436",
+    "size": 4560,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/cnb/RGBCnbReloadWakeup.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/cnb/RGBCnbReloadWakeup.java",
+    "sha": "a31a7c1c077e469477047a6b75a295069a6767b1",
+    "size": 10794,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/config/RGBClientConfig.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/config/RGBClientConfig.java",
+    "sha": "46c944368c2c29ef9fa3b442849c1868fe79f4d8",
+    "size": 2811,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightColor4.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightColor4.java",
+    "sha": "e5142d32facb0dbbfbf6b97f0b270a7c6240fb62",
+    "size": 1423,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightColor8.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightColor8.java",
+    "sha": "6fac21e0fba59e0f4201212d3a229916d551763f",
+    "size": 901,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightEngine.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightEngine.java",
+    "sha": "8f247b966c781dce87d85f67837624cddaf76151",
+    "size": 19405,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightPersistence.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightPersistence.java",
+    "sha": "6aafed46b3cdca20bd157254fd2d061220db80da",
+    "size": 17959,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightSection.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightSection.java",
+    "sha": "5b8b8c75f583ef0b4ee9e0928a4166f04a790405",
+    "size": 2267,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightStorage.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBLightStorage.java",
+    "sha": "91181afeba7d1dbcf3850a7ddbbf9a44a4f94a0f",
+    "size": 4791,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBRealLightEngine.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBRealLightEngine.java",
+    "sha": "475933a814d46c5549edf3b217a77834357c43cf",
+    "size": 71740,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBRenderInvalidator.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBRenderInvalidator.java",
+    "sha": "bd8d3e3bd1ce09ea3fbcc02e0ac968f941d29430",
+    "size": 14334,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBSourceIndex.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/RGBSourceIndex.java",
+    "sha": "8450139929435adbd40035be3b9c6a91fedcf2ff",
+    "size": 6660,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/SodiumQuadDataAccessor.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/SodiumQuadDataAccessor.java",
+    "sha": "5932cba1e7652a85e80f5f395264de5e071a61ec",
+    "size": 148,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/SodiumRgbBridge.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/client/lighting/SodiumRgbBridge.java",
+    "sha": "904dbb994ff9f2d63cdae67e339792af76cf9433",
+    "size": 2765,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/CnbChiseledBlockPickBlockServerConfigMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/CnbChiseledBlockPickBlockServerConfigMixin.java",
+    "sha": "da423f3e627afe08908d95e78b65fbdeb067885b",
+    "size": 1265,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/RGBBlocksMixinPlugin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/RGBBlocksMixinPlugin.java",
+    "sha": "944ae45bfbf4b979ddabff489112b55d03c70207",
+    "size": 942,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/ClientLevelMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/ClientLevelMixin.java",
+    "sha": "a4e6dfa004b18684b6657482399021d500092a88",
+    "size": 4599,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbChiseledBlockColorProviderMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbChiseledBlockColorProviderMixin.java",
+    "sha": "ce9125759a61bbdeb5ba8340a90604852e5575c0",
+    "size": 2110,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbChiseledBlockEntityMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbChiseledBlockEntityMixin.java",
+    "sha": "1f440b3c2c010866fb38fd2aa533280fa5fade95",
+    "size": 2547,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbChiseledBlockModelDataManagerMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbChiseledBlockModelDataManagerMixin.java",
+    "sha": "40f34d514f84d443fbfe104ae0642a5cdee14291",
+    "size": 1258,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbChiseledBlockStateModelMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbChiseledBlockStateModelMixin.java",
+    "sha": "80203aa71e121dedd0fcc2f222159ce1ee925236",
+    "size": 1436,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbMutableStatisticsLightEmissionMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/CnbMutableStatisticsLightEmissionMixin.java",
+    "sha": "8bcd79598750a551bf77b648f9db32fcfb245536",
+    "size": 2615,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/LevelLightEngineMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/LevelLightEngineMixin.java",
+    "sha": "717f224c2034606dff088c7452ced713dd43c84c",
+    "size": 811,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/LightmapRenderStateExtractorMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/LightmapRenderStateExtractorMixin.java",
+    "sha": "1ff88a486ebe2be52510d87160d2711a7cf0e0d5",
+    "size": 654,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/MinecraftDisconnectMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/MinecraftDisconnectMixin.java",
+    "sha": "35aeacd4ba06c042519733a4eb4618d1a5a49b21",
+    "size": 1969,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/ModelBlockRendererMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/ModelBlockRendererMixin.java",
+    "sha": "972b7e4578c53eef125ba0ef8b6c118b4bbac6ee",
+    "size": 1423,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/SodiumChunkBuilderMeshingTaskMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/SodiumChunkBuilderMeshingTaskMixin.java",
+    "sha": "59291462f3e4a9e64a10dd7f64ccd320f50a00a2",
+    "size": 4141,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/SodiumMutableQuadViewImplMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/SodiumMutableQuadViewImplMixin.java",
+    "sha": "e70179a83912767dfb1d5f75d579c36dde617aa1",
+    "size": 3065,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/SodiumQuadViewImplAccessorMixin.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/mixin/client/SodiumQuadViewImplAccessorMixin.java",
+    "sha": "7c0b675932858e5457298e459caff8d83004b576",
+    "size": 691,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/runtime/RGBRuntime.java",
+    "path": "rgb-blocks-compat/recovered/neoforge/com/rgbblocks/runtime/RGBRuntime.java",
+    "sha": "7c30d9dc7fb88d62af9539ef5f09a96962d6f5ba",
+    "size": 10610,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/recovered/recovery-manifest.json",
+    "path": "rgb-blocks-compat/recovered/recovery-manifest.json",
+    "sha": "c6f7ba614b75a72da8e8ccfcc46b1cd104d168cf",
+    "size": 5022,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/stage_owner_original.py",
+    "path": "rgb-blocks-compat/stage_owner_original.py",
+    "sha": "940b70f15334a08e3dc16348119c58b27a5f532b",
+    "size": 17625,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_clone_owner_resources.py",
+    "path": "rgb-blocks-compat/test_clone_owner_resources.py",
+    "sha": "b5b7f33f239a4919741511afd41527852cbe2d8c",
+    "size": 2917,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_blockinformation_accessors_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_blockinformation_accessors_javac.py",
+    "sha": "27df3765af164a0d051970edaa741f1648dff7b5",
+    "size": 7856,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_chaos_choreography_offline.py",
+    "path": "rgb-blocks-compat/test_cnb_chaos_choreography_offline.py",
+    "sha": "69ee117245077a19cf558ba6c20107785cee1143",
+    "size": 5220,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_integrated_lan_probe_offline.py",
+    "path": "rgb-blocks-compat/test_cnb_integrated_lan_probe_offline.py",
+    "sha": "4007c5a6f833eb25ffb6a7935a09c9b4e7f1bf01",
+    "size": 3980,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_lan_host_client_bake_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_lan_host_client_bake_javac.py",
+    "sha": "9437013e066e291fa315bb0ca3ea9265941b3893",
+    "size": 5728,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_live_source_reconcile_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_live_source_reconcile_javac.py",
+    "sha": "229d311f4fd0e1b74ff07ef3fd45815b921ab5e0",
+    "size": 13645,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_mesh_oracle_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_mesh_oracle_javac.py",
+    "sha": "e1c48113312ba6f60e3e4d55637236f0ec5bf4ce",
+    "size": 6187,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_mesh_source_scan_churn_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_mesh_source_scan_churn_javac.py",
+    "sha": "8cc191938207d66bbe1c130803fb710dd9207be5",
+    "size": 8845,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_mesh_tile_aba_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_mesh_tile_aba_javac.py",
+    "sha": "143a83d4301d3de1c8b28944dd22b7431e64db89",
+    "size": 13081,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_missing_source_discovery_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_missing_source_discovery_javac.py",
+    "sha": "6b42935229acbce0d61d5259f94f4742f3588cc5",
+    "size": 13134,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_nonpublic_model_reflection_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_nonpublic_model_reflection_javac.py",
+    "sha": "def750b017a7b98880bd0be54214d14d886da42f",
+    "size": 6848,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_scena_rendered_quads_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_scena_rendered_quads_javac.py",
+    "sha": "69fbf553644c35640168dac2a8c247a662aa128e",
+    "size": 10535,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_trailing_bake_scheduler_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_trailing_bake_scheduler_javac.py",
+    "sha": "505e91b9378a22a0b01e198546a55cb5fc4f3fbc",
+    "size": 27803,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_cnb_trailing_model_reflection_javac.py",
+    "path": "rgb-blocks-compat/test_cnb_trailing_model_reflection_javac.py",
+    "sha": "daf2f082ed39b8624c176be6144f966bd1773dc7",
+    "size": 4320,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1201_forge_client.py",
+    "path": "rgb-blocks-compat/test_mc1201_forge_client.py",
+    "sha": "bc698e2b03f42ed50e3c7132c211e3d9dd2f35b4",
+    "size": 5837,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1201_forge_inworld.py",
+    "path": "rgb-blocks-compat/test_mc1201_forge_inworld.py",
+    "sha": "20f5294737df9701b5c607f03b0c2a7a4b56f9c9",
+    "size": 17528,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1201_forge_production_client.py",
+    "path": "rgb-blocks-compat/test_mc1201_forge_production_client.py",
+    "sha": "94fe9c8fc57b033694f5257957a224895ec6b60d",
+    "size": 7560,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1201_forge_server.py",
+    "path": "rgb-blocks-compat/test_mc1201_forge_server.py",
+    "sha": "c8f1b9035dcfc83d1c3ec0df6bc3dcffcdb4626c",
+    "size": 6987,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1201_forge_two_clients.py",
+    "path": "rgb-blocks-compat/test_mc1201_forge_two_clients.py",
+    "sha": "964814595a45e3c25451b80309bcbca4fe0168e3",
+    "size": 73598,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1211_fabric_client.py",
+    "path": "rgb-blocks-compat/test_mc1211_fabric_client.py",
+    "sha": "725eab131589eb62482c18b9a7c9e2f05b0d930e",
+    "size": 5571,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1211_fabric_inworld.py",
+    "path": "rgb-blocks-compat/test_mc1211_fabric_inworld.py",
+    "sha": "fad8242d89730d22729dc0ab10bbac37e61156f5",
+    "size": 11564,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1211_fabric_server.py",
+    "path": "rgb-blocks-compat/test_mc1211_fabric_server.py",
+    "sha": "1558f535b6786885571921f61eaadc637a052458",
+    "size": 7558,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1211_neoforge_inworld.py",
+    "path": "rgb-blocks-compat/test_mc1211_neoforge_inworld.py",
+    "sha": "d94bc7a31030b21e581c2970fc9226b010169816",
+    "size": 15970,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1211_neoforge_server.py",
+    "path": "rgb-blocks-compat/test_mc1211_neoforge_server.py",
+    "sha": "3b82053da39140d592b2672c3aab1db29ce76a0d",
+    "size": 8798,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_mc1211_neoforge_two_clients.py",
+    "path": "rgb-blocks-compat/test_mc1211_neoforge_two_clients.py",
+    "sha": "fa7e7996de86cd2e2ef96ac74c93e528f8d19ac6",
+    "size": 67282,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_owner_forge_runtime_packets_offline.py",
+    "path": "rgb-blocks-compat/test_owner_forge_runtime_packets_offline.py",
+    "sha": "5bc67f8f8624585cc7a9f49edf7097df10bcba45",
+    "size": 5162,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_owner_private_release_source.py",
+    "path": "rgb-blocks-compat/test_owner_private_release_source.py",
+    "sha": "89268c5160b9e7c3e8b938f96e376c4271a73629",
+    "size": 9313,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_owner_source_runtime_transforms_offline.py",
+    "path": "rgb-blocks-compat/test_owner_source_runtime_transforms_offline.py",
+    "sha": "94e16bcf5ead7350d202a746d7f1f5cff9ea01c1",
+    "size": 3821,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_source_first_pipeline_static.py",
+    "path": "rgb-blocks-compat/test_source_first_pipeline_static.py",
+    "sha": "9d0eb009caa9fa39dd8a7d0bcbf5baf42ce06af5",
+    "size": 9726,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_source_first_workflow_guard.py",
+    "path": "rgb-blocks-compat/test_source_first_workflow_guard.py",
+    "sha": "f60e9fe316c46a210a61d969501828d9e96fbbd4",
+    "size": 9308,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/test_windows_ready_server.py",
+    "path": "rgb-blocks-compat/test_windows_ready_server.py",
+    "sha": "76ecd51d5044800c4b8f8d513623f65d36d19710",
+    "size": 7524,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/transfer_private_handoff.py",
+    "path": "rgb-blocks-compat/transfer_private_handoff.py",
+    "sha": "c9fe8b0e4246d244a9356da3c06dd786c6d4acde",
+    "size": 6996,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/validate_full_parity.py",
+    "path": "rgb-blocks-compat/validate_full_parity.py",
+    "sha": "acb2bef32192a677529d0e1e370bbdd5e3f47034",
+    "size": 7412,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/verify_actual_cnb_dependency_jars.py",
+    "path": "rgb-blocks-compat/verify_actual_cnb_dependency_jars.py",
+    "sha": "7c3ca004994166464d79bc33f6dab97b9d0430f3",
+    "size": 12799,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/verify_baseline_assets.py",
+    "path": "rgb-blocks-compat/verify_baseline_assets.py",
+    "sha": "48efbd11c05a4acc65aa5b47271f79ea9b438bf8",
+    "size": 2646,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/verify_native_owner_mixin_inventory.py",
+    "path": "rgb-blocks-compat/verify_native_owner_mixin_inventory.py",
+    "sha": "241634b8970f004e9e2a210f8bbaa7ca6006b6a6",
+    "size": 4232,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/verify_owner_runtime_migration.py",
+    "path": "rgb-blocks-compat/verify_owner_runtime_migration.py",
+    "sha": "f39d9b0037cceae389f3181d2da4c1d5e4cd4eb2",
+    "size": 3756,
+    "mode": "100644"
+  },
+  {
+    "original_path": "rgb-blocks-compat/verify_upstream.py",
+    "path": "rgb-blocks-compat/verify_upstream.py",
+    "sha": "5e65d9f4703eb358831f6f1acdfbca17e96394b1",
+    "size": 7736,
+    "mode": "100644"
+  }
+]
